@@ -1,0 +1,4 @@
+# Enlace corto de la demo (el que llevan el QR y los mensajes).
+# 302 a propósito: el destino puede cambiar sin volver a imprimir nada.
+# Netlify conserva ?soy=candidato y ?soy=partido.
+/demo  https://crm.lazala.co/demo  302
